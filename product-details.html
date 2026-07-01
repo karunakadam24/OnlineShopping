@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product Details</title>
+
+<style>
+.box{
+width:400px;
+margin:50px auto;
+padding:20px;
+background:#eee;
+}
+
+button{
+padding:10px;
+background:green;
+color:white;
+}
+
+</style>Zz
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Mobile</h1>
+
+<p>
+Brand: Samsung
+</p>
+
+<p>
+Price: ₹20000
+</p>
+
+<p>
+6GB RAM, 128GB Storage
+</p>
+
+
+<form action="CartServlet" method="post">
+
+<input type="hidden" name="product" value="Mobile">
+
+<input type="hidden" name="price" value="20000">
+
+
+Quantity:
+
+<input type="number" name="qty" value="1">
+
+
+<br><br>
+
+<button>Add To Cart</button>
+
+
+</form>
+
+
+</div>
+
+
+</body>
+</html>
